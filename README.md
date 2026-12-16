@@ -2,6 +2,9 @@
 
 用支持 WebGL 2 的浏览器打开 index.html 即可离线游玩。所有模型、站牌贴图和程序已打包到文件内。
 
+- 在线试玩：<https://nemiceking.github.io/hku-zhangjiang-campus-simulator/>
+- 仓库地址：<https://github.com/NEmiceKing/hku-zhangjiang-campus-simulator>
+
 `previews/` 目录包含实机截图：`cds1-entrance.png`、`cds2-entrance.png`、`club-entrance.png` 与 `cds-doors-lane.png` 对照三处大门的新朝向，`cds-lobby.png`、`cds-lobby-left.png`、`cds-keyboard.png`、`cds-gates.png`、`cds-elevators.png`、`cds-elevator-car.png` 展示 CDS-1 大堂、大屏、键盘墙、闸机和 8 台电梯。
 
 ## 实机截图
